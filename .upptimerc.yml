@@ -5,15 +5,15 @@ sites:
   - name: Etriphany
     url: https://www.etriphany.com
     type: globalping
-    location: aws+europe,aws+north america,aws+south america --limit 2
+    location: aws+north america
   - name: GreenKeeper API
     url: https://green-keeper-vercel.vercel.app/health
     type: globalping
-    location: aws+europe,aws+north america,aws+south america --limit 2
+    location: aws+north america
   - name: Fluent Beats
     url: https://fluent-beats.github.io
     type: globalping
-    location: aws+europe,aws+north america,aws+south america --limit 2
+    location: aws+north america
 
 status-website:
   cname: status.etriphany.com
