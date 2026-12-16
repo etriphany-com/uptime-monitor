@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 476,
-    "timeDay": 610,
-    "timeWeek": 610,
-    "timeMonth": 610,
+    "timeDay": 549,
+    "timeWeek": 549,
+    "timeMonth": 549,
     "timeYear": 493,
     "dailyMinutesDown": {}
   },
@@ -23,19 +23,20 @@
     "icon": "https://icons.duckduckgo.com/ip3/green-keeper-vercel.vercel.app.ico",
     "slug": "green-keeper-api",
     "status": "down",
-    "uptime": "98.20%",
-    "uptimeDay": "99.25%",
-    "uptimeWeek": "99.89%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.99%",
-    "time": 2185,
-    "timeDay": 209,
-    "timeWeek": 209,
-    "timeMonth": 209,
-    "timeYear": 2426,
+    "uptime": "98.13%",
+    "uptimeDay": "48.58%",
+    "uptimeWeek": "92.65%",
+    "uptimeMonth": "98.31%",
+    "uptimeYear": "99.85%",
+    "time": 2179,
+    "timeDay": 181,
+    "timeWeek": 181,
+    "timeMonth": 181,
+    "timeYear": 2417,
     "dailyMinutesDown": {
       "2025-12-21": 36,
-      "2026-12-15": 11
+      "2026-12-16": 658,
+      "2026-12-15": 83
     }
   },
   {
@@ -49,11 +50,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 46,
-    "timeDay": 46,
-    "timeWeek": 46,
-    "timeMonth": 46,
-    "timeYear": 46,
+    "time": 197,
+    "timeDay": 197,
+    "timeWeek": 197,
+    "timeMonth": 197,
+    "timeYear": 197,
     "dailyMinutesDown": {}
   }
 ]
