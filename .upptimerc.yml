@@ -5,7 +5,7 @@ sites:
   - name: Etriphany
     url: https://www.etriphany.com
     type: globalping
-    location: aws-us-east-1, aws-us-west-1, eu-south-1, eu-north-1, azure, google --limit 2
+    location: aws-us-east-1, aws-us-west-1, eu-south-1, eu-north-1, azure, google
   - name: GreenKeeper API
     url: https://green-keeper-vercel.vercel.app/health
     type: globalping
